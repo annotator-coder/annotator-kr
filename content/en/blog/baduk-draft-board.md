@@ -1,6 +1,6 @@
 ---
 title: "I Gave Go Players Stat Cards | A Draft Board Built from 30,000 Games"
-date: '2026-09-30'
+date: '2026-10-15'
 category: Essays & Columns
 excerpt: "I built stat cards for 58 professional Go players, borrowing from fantasy hockey draft helpers. The simulation predicted about as well as luck."
 readingTime: 8
@@ -20,6 +20,8 @@ In my last post I wrote that as AI narrowed the gap among top players, prize mon
 The raw material is public. goratings, which tracks Elo ratings for players worldwide, keeps every game's date, colors, result and opponent rating. Pulling the records of Korea's top 64 players gave me about 30,000 games. I added career records and titles from the Korea Baduk Association's player pages. The 58 players with at least eight games in the last two years became the sample.
 
 I settled on nine axes: current strength, form over the last six months, results against strong opponents, results against foreign players, results with black and with white, growth over the past year, how rarely they suffer upsets, and big-stage experience. The overall average was set at 50, with one standard deviation equal to 15 points — meant to look like character stats in a video game.
+
+![The draft board: a ranking of 58 players on the left, and Shin Jin-seo 9p's player card with a stat radar on the right](/blog/baduk-draft-board.png)
 
 Splitting black and white came from a question I had while watching the league. In team matches, colors are decided by lot. If a player is unusually weak with black, that's a risk left to chance. When I ran the data, a handful of players did show a notable gap between colors. I wondered whether they knew.
 
