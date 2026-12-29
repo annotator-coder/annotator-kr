@@ -1,5 +1,5 @@
 ---
-order: -2
+order: 1
 title: Built Molecule by Molecule — A History of Korean Petrochemicals
 category: Data Story · Industrial History
 tags:

@@ -1,5 +1,5 @@
 ---
-order: 1
+order: 6
 title: Building an AI Newsroom Assistant Team
 category: AI · Content System
 tags:
@@ -11,33 +11,27 @@ tags:
   - Multichannel
 year: '2026'
 href: 'https://gscaltexmediahub.com/'
-tagline: 'An AI content team for GS Caltex Media Hub — planning, production, editing, distribution, and analytics in one system'
+tagline: An AI assistant team that helps make Media Hub content, from planning to performance review
 description: >-
-  Designed and built a dedicated AI content assistant team for GS Caltex Media Hub, a brand journalism platform.
-  Brand tone and voice, content series specifications, a multichannel distribution guide, the operating workflow,
-  and KPIs are unified into a single operating system that supports the full cycle from planning to performance
-  analysis. Built on a Human-in-the-loop principle: AI handles drafts and analysis, people decide and publish.
+  Designed an AI content assistant team for GS Caltex Media Hub, the company's brand journalism platform.
+  Brand tone, series formats, channel guides, production steps and KPIs were folded into one set of
+  operating rules. AI drafts and analyzes; people decide and publish.
 problem: >-
-  Media Hub runs many series — press releases, magazines, interviews, long-form features, employee stories,
-  trend columns — across scattered channels, making it hard to keep brand voice consistent while moving fast.
-  Content was produced per channel in isolation, and performance only surfaced afterward as fragmented data.
-  Above all, there was no system to regularly diagnose the existing newsroom's strengths and weaknesses and turn
-  that into improvements.
+  Media Hub runs many series (press releases, magazine pieces, interviews, long-form features, profiles,
+  trend columns) across many channels. Keeping one voice while moving fast was hard. Each channel made its
+  own content, and performance was checked afterward from scattered data. There was also no regular way to
+  look at what the newsroom did well or badly and fix it.
 approach:
-  - >-
-    Designed an AI content team operating system — unifying the 4 brand voice principles and prohibited
-    expressions, per-series specs (press release / magazine / short interview / unboxing / FACE+TIME / INSIGHT+),
-    and the multichannel distribution guide into a single prompt framework
-  - 'Hub-Spoke architecture — defined a Core-Derivative distribution flow that radiates from the web original (Hub) to LinkedIn, Instagram, YouTube, newsletter, and internal magazine'
-  - 'Placed AI across a 6-stage production workflow (plan → research → draft → editing & fact-check → multichannel derivatives → publish & measure), with people reviewing and approving — a Human-in-the-loop structure'
-  - Used the system directly to build the Artfesta plan — concept, content structure, detailed composition, execution, and per-channel derivatives
-  - Set up automatic weekly content reports and monthly reports, feeding them into weekly and monthly team meeting agendas
+  - Wrote one prompt set covering four brand-voice principles and banned expressions, formats for each series (press release, magazine, short interview, unboxing, FACE+TIME, INSIGHT+) and channel distribution guides
+  - Set a distribution flow with the web original as the hub, branching out to LinkedIn, Instagram, YouTube, the newsletter and the internal magazine
+  - Split the work for AI across six steps (planning, reporting, drafting, copyediting and fact-checking, channel versions, publishing and review), with a person reviewing and approving at each step
+  - Used the system as-is to plan Artfesta. Concept, content lineup and channel versions came out in one pass
+  - Weekly and monthly content reports arrive automatically and go straight onto the team meeting agenda
 outcome:
-  - Established a system that regularly diagnoses the existing newsroom (Media Hub) strategy and connects it to improvement reporting
-  - Settled an operating loop — weekly and monthly reports → team meeting → content direction adjustment
-  - Accelerated Artfesta planning, composition, and execution in collaboration with the AI team, extending one consistent message across channels
-  - Reduced quality variance by auto-applying brand voice, prohibited-expression, and fact-check checklists to every piece
-  - Embedded the Human-in-the-loop principle into operations — AI for drafts and analysis, people for judgment and publishing
+  - Media Hub strategy now gets checked on a schedule, with improvement proposals reported upward
+  - Reading the weekly and monthly reports and setting the next content direction in the meeting became routine
+  - Artfesta took less time from planning to execution, and the message stayed consistent across channels
+  - Brand voice rules, banned expressions and the fact-check list apply to every piece automatically, so quality swings less
 images:
   - src: /portfolio/mediahub-ai-system.png
     caption: GS Caltex Media Hub AI content team operating system — AI production workflow (left), content HUB (center), distribution channel network (right), and Core-Derivative distribution timeline

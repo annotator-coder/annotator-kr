@@ -1,5 +1,5 @@
 ---
-order: -1
+order: 3
 title: 회의실 단어장 — 사내 용어 해설 숏폼 시리즈
 category: 사내 커뮤니케이션 · 영상
 tags:

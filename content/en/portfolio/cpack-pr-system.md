@@ -9,23 +9,26 @@ tags:
   - System Design
   - Data PR
 year: '2025'
-tagline: 1Pager → C-Pack → Stakeholder — a pipeline for running strategic PR on data
+tagline: PR that bundles a whole topic, not one press release, and sends it to the people who need it
 description: >-
-  An integrated PR operating system proposed and designed for an energy company's PR team, built around the 1Pager format. When a Project Owner (PO) maps out a PR blueprint as a 1Pager, related content is bundled into a C-Pack and projected to pre-defined stakeholders. After real-world operation in H1 2025, the system was refined with data for H2.
+  A 1Pager-based way of running PR, proposed and designed for an energy company's PR team. A project
+  owner sketches the PR plan on a single 1Pager; related content is bundled into a C-Pack and sent to
+  stakeholders defined in advance. We ran it for real in the first half of 2025 and adjusted it for the
+  second half based on the data.
 problem: >-
-  PR activities were fragmented at the press release level. Content on the same topic was not reaching stakeholders with a consistent message, and there was no system to measure effectiveness.
+  PR was chopped up into one press release at a time. Content on the same topic reached stakeholders in
+  pieces, and there was no way to measure whether it worked.
 approach:
-  - 1Pager format design — a single-page PR blueprint capturing goals, key messages, expected outcomes, and communication tools
-  - Structured integrated PR through a dual PO (Project Owner) / IO (Item Owner) system
-  - Individual content items bundled into C-Packs and sent to stakeholders in a trackable form
-  - Quantitative data (views, read time) measured alongside qualitative indicators (press coverage, meeting connections)
-  - >-
-    H2 improvements based on H1 lessons: real-name/anonymous dual-track, expanded recipient list, shifted to deadline-backward scheduling for C-Pack dispatch
+  - Made a 1Pager template that fits the goal, key message, expected effect and tools on one page
+  - Split roles between project owners (PO) and item owners (IO) so it was clear who was responsible for what
+  - Bundled individual pieces into C-Packs and sent them to stakeholders in a form that shows who opened them
+  - Looked at numbers like views and reading time alongside whether they led to articles or meetings
+  - Using what we learned in the first half, the second half split into named and anonymous tracks, widened the recipient list, and planned schedules backward from the target send date
 outcome:
-  - 'H1: 8 1Pagers produced and operated, with 30+ associated content items'
-  - 'Key C-Pack: 200 views, average read time 11 min 34 sec (high engagement relative to standard distribution)'
-  - Government ministry working-level meetings secured; multiple press coverage outcomes confirmed
-  - Stakeholder journalist and columnist database built
+  - Ran eight 1Pagers and about 30 related content items in the first half
+  - The main C-Pack drew 200 views with an average reading time of 11 minutes 34 seconds, far longer than material simply sent out
+  - Some led to working-level meetings with government ministries, and several turned into news articles
+  - Built a stakeholder database of reporters and columnists
 images:
   - src: /portfolio/cpack-system-diagram.png
     caption: C-Pack operating system structure — 1Pager → Target-specific PR rollout → Package → Stakeholder projection → Review

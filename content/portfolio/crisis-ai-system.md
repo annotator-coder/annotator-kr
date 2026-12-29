@@ -1,5 +1,5 @@
 ---
-order: 2
+order: 7
 title: 언론 위기대응 AI 시스템
 category: AI · 위기관리
 tags:

@@ -1,5 +1,5 @@
 ---
-order: 4
+order: 9
 title: Energy Statistics Dashboard
 category: Data Journalism
 tags:

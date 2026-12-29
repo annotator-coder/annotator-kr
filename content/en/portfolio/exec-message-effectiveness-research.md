@@ -1,5 +1,5 @@
 ---
-order: 16
+order: 21
 title: Executive Message Effectiveness Research System
 category: Internal Communications · Research
 tags:
@@ -9,29 +9,28 @@ tags:
   - Qual-Quant Triangulation
   - Executive Communications
 year: '2026'
-tagline: 'Beyond view counts — a diagnostic system weaving interviews and anonymous surveys to measure how executive messages actually land'
+tagline: Not page views. Did employees actually understand the leadership message, and did it land?
 description: >-
-  Designed and built a research system that triangulates in-depth interviews with anonymous surveys
-  to diagnose whether recurring executive messages (New Year's addresses, founding-anniversary
-  speeches, and the like) actually reach, get understood by, and resonate with employees. The survey
-  layer is fully automated with Google Apps Script, from generation to analysis.
+  Built a research setup that cross-checks in-depth interviews against an anonymous survey to see whether
+  leadership messages, such as the New Year address and the founding anniversary speech, reach employees,
+  make sense to them and win them over. The survey is automated with Google Apps Script, from building it
+  to analyzing it.
 problem: >-
-  The effectiveness of executive messages had only ever been measured by view counts. A view count
-  proves someone opened the message — not that they understood it, related to it, or acted on it.
-  Groups with different channel access, such as field workers, were left out of measurement
-  altogether. The team needed a way to ground improvement proposals in empirical data rather than
-  personal taste.
+  Leadership messages had only ever been measured by views. Views tell you someone looked. They don't tell
+  you whether people understood, agreed, or changed anything. Field workers who rarely see internal
+  channels were left out of the measurement entirely. We needed to point to data, not personal taste, when
+  proposing changes.
 approach:
-  - Designed a measurement framework that decomposes message effectiveness into multiple axes — reach, recall, comprehension, resonance (authenticity), relevance, and action (onward sharing)
-  - Structured the research as qual-to-quant triangulation — in-depth interviews surface hypotheses first, then an anonymous survey validates them quantitatively
-  - Automated the survey with Google Apps Script from generation through distribution to analysis — guaranteeing full anonymity while keeping just enough classification questions to analyze gaps between groups
-  - Designed a separate response path for field workers, who are easily excluded from desk-based channels, to shrink measurement blind spots
-  - Embedded benchmark-derived improvement candidates (delivery channels, follow-up content formats) directly into the survey questions, so the research itself prioritizes the next round of actions
-  - Completed qualitative interviews balanced across sites and job levels, then moved to the anonymous-survey stage for extended validation
+  - Broke message impact into reach, recall, understanding, resonance (sincerity), relevance and action (passing it on), and built a framework to measure each
+  - Started with in-depth interviews to find hypotheses, then tested them with numbers through an anonymous survey
+  - Automated survey creation, distribution and analysis with Google Apps Script. Responses stay fully anonymous, with just enough grouping questions to compare groups
+  - Set up a separate response route for field workers who don't sit at a desk reading email
+  - Built improvement options found in other companies' practice (which channel to use, what follow-up content to make) into the survey itself, so the results double as a priority list for what to do next
+  - Finished interviews balanced across sites and job levels, then moved on to widening the check through the survey
 outcome:
-  - First application of interview-survey triangulation to internal-communications effectiveness diagnosis in the organization
-  - Built a reusable research infrastructure with the anonymous-survey pipeline automated end to end — designed to extend to other internal-communications diagnostics
-  - Interviews complete and quantitative triangulation underway — laying the groundwork for improvement proposals based on empirical data instead of gut feeling
+  - First time interviews and a survey were set against each other to diagnose internal communication here
+  - The survey tooling stays behind and can be reused for other internal communication checks
+  - Interviews are done and the survey is under way. Recommendations will rest on this data, not on likes and dislikes
 featured: false
 relatedBlogSlugs: []
 ---

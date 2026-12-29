@@ -1,5 +1,5 @@
 ---
-order: 15
+order: 20
 title: 'PR Team AI Workflow Redesign Blueprint'
 category: Org Design · AI Transformation
 tags:

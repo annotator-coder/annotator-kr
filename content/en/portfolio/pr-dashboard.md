@@ -1,5 +1,5 @@
 ---
-order: 5
+order: 10
 title: PR Team Performance Dashboard
 category: Team Operations · Data
 tags:

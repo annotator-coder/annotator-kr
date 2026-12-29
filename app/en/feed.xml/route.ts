@@ -6,7 +6,7 @@ export const dynamic = 'force-static'
 const BASE_URL = 'https://annotator.kr'
 const SITE_TITLE = 'Annotator'
 const SITE_DESCRIPTION =
-  'PR lead with 11 years as a journalist. Building AI tools while working at the intersection of communications and engineering.'
+  'PR lead with 11 years as a journalist. Builds the tools the job needs, in code.'
 
 function escapeXml(s: string): string {
   return s

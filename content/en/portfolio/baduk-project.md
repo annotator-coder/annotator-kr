@@ -1,5 +1,5 @@
 ---
-order: 10
+order: 15
 title: Go (Baduk) Team Analytics Project
 category: Sports PR · Data
 tags:

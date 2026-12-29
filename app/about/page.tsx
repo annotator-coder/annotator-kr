@@ -5,18 +5,18 @@ import { getKoAlternates } from '@/lib/hreflang'
 
 export const metadata: Metadata = {
   title: 'About',
-  description: '11년 기자 출신 PR 리드. 중앙일보 기자, 오늘의집 PR, GS칼텍스 PR팀장. AI 도구를 직접 만들며 커뮤니케이션과 엔지니어링의 경계에서 일합니다.',
+  description: '11년 기자 출신 PR 리드. 중앙일보 기자, 오늘의집 PR, GS칼텍스 PR팀장. 필요한 도구는 직접 코드를 짜서 만들어 씁니다.',
   alternates: { ...getKoAlternates('/about') },
   openGraph: {
     title: 'About | Annotator(정원엽)',
-    description: '11년 기자 출신 PR 리드. AI 도구를 직접 만들며 커뮤니케이션과 엔지니어링의 경계에서 일합니다.',
+    description: '11년 기자 출신 PR 리드. 필요한 도구는 직접 코드를 짜서 만들어 씁니다.',
     url: 'https://annotator.kr/about',
     type: 'profile',
   },
   twitter: {
     card: 'summary_large_image',
     title: 'About | Annotator(정원엽)',
-    description: '11년 기자 출신 PR 리드. AI 도구를 직접 만들며 커뮤니케이션과 엔지니어링의 경계에서 일합니다.',
+    description: '11년 기자 출신 PR 리드. 필요한 도구는 직접 코드를 짜서 만들어 씁니다.',
   },
 }
 
@@ -26,7 +26,7 @@ const personSchema = {
   name: '정원엽',
   alternateName: ['Wonyeob Jung', 'Annotator'],
   url: 'https://annotator.kr',
-  description: '11년 기자 출신 PR 리드. 중앙일보 기자, 오늘의집 PR, GS칼텍스 PR팀장. AI 도구를 직접 만들며 커뮤니케이션과 엔지니어링의 경계에서 일한다.',
+  description: '11년 기자 출신 PR 리드. 중앙일보 기자, 오늘의집 PR, GS칼텍스 PR팀장. 필요한 도구는 직접 코드를 짜서 만들어 쓴다.',
   jobTitle: 'PR Lead',
   email: 'no1.annotator@gmail.com',
   sameAs: [
@@ -36,6 +36,7 @@ const personSchema = {
   knowsAbout: [
     'AI in Communications', '위기 커뮤니케이션', 'CEO 메시지 관리',
     '데이터 저널리즘', '전략 PR 기획', 'Prompt Engineering',
+    '데이터 분석', '업무 자동화', '모션그래픽',
     'JavaScript', 'TypeScript', 'Next.js',
   ],
   award: [
@@ -49,25 +50,26 @@ const personSchema = {
 const values = [
   {
     title: '밀도 > 분량',
-    desc: '많은 말보다 정확한 말 하나가 낫다. 기사를 쓸 때도, PR 메시지를 만들 때도, 코드를 짤 때도 같은 원칙이 적용된다.',
+    desc: '긴 글보다 정확한 한 문장이 낫다. 기사든 보도자료든 코드든, 줄일 수 있으면 줄인다.',
   },
   {
     title: '타이밍이 콘텐츠다',
-    desc: '아무리 좋은 메시지도 시점이 틀리면 소음이 된다. 언제 말하는가가 무엇을 말하는가만큼 중요하다.',
+    desc: '좋은 메시지도 때를 놓치면 아무도 듣지 않는다. 무엇을 말할지만큼 언제 말할지를 오래 고민한다.',
   },
   {
     title: '도구는 직접 만든다',
-    desc: '필요한 것이 없으면 만든다. 위기대응 AI 프로토타입, PR KPI 대시보드, 인터랙티브 데이터 저널리즘. 만드는 사람이 더 깊이 이해한다. 지금 이 사이트도 직접 코딩했다.',
+    desc: '필요한 게 없으면 만든다. 위기대응 AI 프로토타입, 뉴스 아카이브, 사업 소개 사이트, 짧은 영상도 그렇게 만들었다. 직접 만들어 보면 그 일을 더 잘 알게 된다.',
   },
   {
     title: '기자의 관점을 잃지 않는다',
-    desc: '"이 보도자료가 기사가 될 것인가" — 기자 출신 PR의 가장 큰 자산은 양쪽의 언어를 동시에 이해한다는 것이다.',
+    desc: '보도자료를 쓸 때마다 "이게 기사가 될까"부터 묻는다. 기자로 일한 11년이 남긴 가장 쓸모 있는 습관이다.',
   },
 ]
 
 const skills = [
   'AI in Communications', '위기 커뮤니케이션', 'CEO 메시지 관리',
   '데이터 저널리즘', '전략 PR 기획', 'Prompt Engineering',
+  '데이터 분석·시뮬레이션', '업무 자동화', '모션그래픽·숏폼',
   'JavaScript / TypeScript', 'Next.js', 'HTML / CSS', 'Python',
 ]
 
@@ -84,9 +86,8 @@ export default function About() {
             정원엽 · Wonyeob Jung
           </p>
           <p className="page-header-desc">
-            11년간 기자로 기술 정책과 글로벌 이슈를 취재했고, 유니콘 스타트업에서 위기커뮤니케이션과 PR을 이끌었습니다.
-            지금은 AI 도구를 직접 만들며 커뮤니케이션과 엔지니어링의 경계에서 일합니다.
-            코드를 짜는 스토리텔러, 기자의 시각을 가진 PR 리드.
+            중앙일보에서 11년간 기자로 일했고, 오늘의집에서 PR과 위기 대응을 맡았습니다. 지금은 GS칼텍스 PR팀장입니다.
+            필요한 도구가 없으면 직접 코드를 짜서 만듭니다. 이 사이트도 그렇게 만들었습니다.
           </p>
         </div>
       </div>
@@ -101,13 +102,28 @@ export default function About() {
                 중앙일보에서 11년간 기자로 일했다. 정치·사회·기술을 취재했다. 구글 인앱결제 정책 공론화 연재, 판문점 3D 재현 인터랙티브, 미중 기술패권 심층 기획을 맡았다. Google News Lab Fellowship 심사위원으로도 참여했다.
               </p>
               <p style={{ fontSize: '1.125rem', lineHeight: 1.8, color: 'var(--color-label-muted)' }}>
-                기자처럼 판단하고 PM처럼 운영한다. 무엇이 진짜 이야기이고 누가 진짜 독자인지 먼저 묻고, 데이터와 시스템과 AI 도구로 푼다. 오늘의집에서는 뉴스룸을 만들고 위기대응 AI 프로토타입을 설계했다. 티메프 사태 때는 데이터로 상황을 읽고 시나리오를 미리 짜 4주 만에 대응을 정리했다.
+                오늘의집에서는 뉴스룸을 만들고 위기대응 AI 프로토타입을 설계했다. 티메프 사태 때는 데이터로 상황을 먼저 읽고 시나리오를 미리 짜 뒀고, 4주 만에 대응을 마무리했다. 일하는 순서는 기자 때와 크게 다르지 않다. 무엇이 진짜 이야기인지, 누가 읽을지를 먼저 묻고 그다음에 데이터와 도구를 꺼낸다.
               </p>
               <p style={{ fontSize: '1.125rem', lineHeight: 1.8, color: 'var(--color-label-muted)' }}>
-                지금은 대기업 PR 팀을 이끈다. 데일리 스탠드업, A/B 테스트, 데이터 기반 업무 결정, 회고 시스템을 적용해 팀을 운영하고 있다. 최근 관심사는 기술과 가치, 커뮤니케이션이 만나는 지점이다.
+                지금은 GS칼텍스에서 PR팀을 이끈다. 아침마다 짧게 모여 그날 일을 맞추고, 숫자를 보고 정하고, 끝나면 돌아본다. 2026년에는 팀이 일하는 방식을 꽤 많이 바꿨다. 보도자료 성과를 건수 대신 어디에 어떻게 실렸는지로 따지기 시작했고, 반년치 뉴스 스크랩 3천여 건은 다시 꺼내 물어볼 수 있는 아카이브로 만들었다. 회사 사업 소개는 4개 언어 스크롤 사이트로, 사내 용어 설명은 촬영 없는 짧은 영상으로 만들었다. 대부분 외주 없이 직접 만들었고, 그래서 고치는 것도 빨랐다.
               </p>
             </div>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '32px' }}>
+              <div>
+                <p className="section-label">2026 주요 작업</p>
+                <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
+                  {[
+                    { slug: 'business-story-scrollytelling', title: '사업부문 스크롤텔링 시리즈', sub: '4개 언어 · 40여 페이지' },
+                    { slug: 'pr-intelligence-pipeline', title: 'PR팀 인텔리전스 파이프라인', sub: '스크랩 3,016건 아카이브' },
+                    { slug: 'meeting-room-glossary', title: '회의실 단어장', sub: '사내 용어 숏폼 시리즈' },
+                  ].map((item) => (
+                    <Link key={item.slug} href={`/portfolio/${item.slug}`} style={{ fontSize: '0.9375rem' }}>
+                      <span style={{ fontWeight: 600 }}>{item.title} →</span>
+                      <span style={{ color: 'var(--color-label-muted)', marginLeft: '8px' }}>{item.sub}</span>
+                    </Link>
+                  ))}
+                </div>
+              </div>
               <div>
                 <p className="section-label">수상·학력</p>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>

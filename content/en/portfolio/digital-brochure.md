@@ -1,5 +1,5 @@
 ---
-order: 8
+order: 13
 title: Energy Company Digital Brochure
 category: Brand Content
 tags:

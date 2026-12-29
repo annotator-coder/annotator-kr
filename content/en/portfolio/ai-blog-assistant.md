@@ -1,5 +1,5 @@
 ---
-order: 11
+order: 16
 title: AI Blog Assistant
 category: AI · Content Automation
 tags:

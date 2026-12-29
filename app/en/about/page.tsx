@@ -5,11 +5,11 @@ import { getEnAlternates } from '@/lib/hreflang'
 
 export const metadata: Metadata = {
   title: 'About',
-  description: 'PR Lead with 11 years as a journalist. Former JoongAng Ilbo reporter, Ohouse PR, now at GS Caltex. Building AI tools at the intersection of storytelling and engineering.',
+  description: 'PR Lead with 11 years as a journalist. Former JoongAng Ilbo reporter, Ohouse PR, now at GS Caltex. Builds the tools the job needs, in code.',
   alternates: getEnAlternates('/en/about'),
   openGraph: {
     title: 'About | Annotator (Wonyeob Jung)',
-    description: 'PR Lead with 11 years as a journalist. Building AI tools at the intersection of communication and engineering.',
+    description: 'PR Lead with 11 years as a journalist. Builds the tools the job needs, in code.',
     url: 'https://annotator.kr/en/about',
     type: 'profile',
     locale: 'en_US',
@@ -17,7 +17,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'About | Annotator (Wonyeob Jung)',
-    description: 'PR Lead with 11 years as a journalist. Building AI tools at the intersection of communication and engineering.',
+    description: 'PR Lead with 11 years as a journalist. Builds the tools the job needs, in code.',
   },
 }
 
@@ -27,7 +27,7 @@ const personSchema = {
   name: 'Wonyeob Jung',
   alternateName: ['정원엽', 'Annotator'],
   url: 'https://annotator.kr/en',
-  description: 'PR Lead with 11 years as a journalist. Former JoongAng Ilbo reporter, Ohouse PR, now PR team lead at a major energy company. Building AI tools at the intersection of communication and engineering.',
+  description: 'PR Lead with 11 years as a journalist. Former JoongAng Ilbo reporter, Ohouse PR, now PR team lead at a major energy company. Builds the tools the job needs, in code.',
   jobTitle: 'PR Lead',
   email: 'no1.annotator@gmail.com',
   sameAs: [
@@ -49,25 +49,26 @@ const personSchema = {
 const values = [
   {
     title: 'Density over volume',
-    desc: 'One precise word beats ten vague ones. The same principle applies whether writing an article, crafting a PR message, or writing code.',
+    desc: 'One accurate sentence beats a long one. Article, press release or code: if it can be shorter, I make it shorter.',
   },
   {
     title: 'Timing is content',
-    desc: 'Even the best message becomes noise if the timing is wrong. When you speak matters as much as what you say.',
+    desc: 'A good message that misses its moment gets ignored. I spend as long on when to say something as on what to say.',
   },
   {
     title: 'Build the tools yourself',
-    desc: "If the tool doesn't exist, build it. Crisis AI prototype, PR KPI dashboard, interactive data journalism. Builders understand more deeply. This site, too, is hand-coded.",
+    desc: "If I need something that doesn't exist, I make it. A crisis-response AI prototype, a news archive, a business site, short videos. Building a thing teaches you the job better.",
   },
   {
     title: "Keep the journalist's eye",
-    desc: '"Will this press release become a story?" — The biggest asset of a journalist-turned-PR is understanding both sides of the conversation simultaneously.',
+    desc: `Every time I write a press release, I first ask, "Would I have written this up?" It's the most useful habit 11 years of reporting left me.`,
   },
 ]
 
 const skills = [
   'AI in Communications', 'Crisis Communication', 'CEO Messaging',
   'Data Journalism', 'Strategic PR Planning', 'Prompt Engineering',
+  'Data Analysis & Simulation', 'Workflow Automation', 'Motion Graphics & Short-form',
   'JavaScript / TypeScript', 'Next.js', 'HTML / CSS', 'Python',
 ]
 
@@ -85,9 +86,8 @@ export default function EnAbout() {
             Wonyeob Jung · 정원엽
           </p>
           <p className="page-header-desc">
-            Spent 11 years as a journalist covering technology policy and global issues, then led crisis communication and PR at a unicorn startup.
-            Now building AI tools at the intersection of communication and engineering.
-            A storyteller who codes. A PR lead with a journalist's eye.
+            I spent 11 years as a reporter at JoongAng Ilbo, then handled PR and crisis response at Ohouse. Now I lead the PR team at GS Caltex.
+            When the tool I need doesn't exist, I write the code for it. That's how this site got built, too.
           </p>
         </div>
       </div>
@@ -102,13 +102,28 @@ export default function EnAbout() {
                 I spent 11 years as a reporter at JoongAng Ilbo, covering politics, society, and technology. I ran a series that pushed Google's in-app billing policy into public debate, an interactive that rebuilt Panmunjeom in 3D, and a deep report on the US-China tech rivalry. I also served as a judge for the Google News Lab Fellowship.
               </p>
               <p style={{ fontSize: '1.125rem', lineHeight: 1.8, color: 'var(--color-label-muted)' }}>
-                I think like a journalist and run like a product manager. First I ask what the real story is and who the real audience is, then I solve it with data, systems, and AI tools. At Ohouse I built a newsroom and designed a crisis-response AI prototype. During the TMON/WeMakePrice crisis, I read the situation through data and mapped out the scenarios in advance, and we closed it in four weeks.
+                At Ohouse I built a newsroom and designed a crisis-response AI prototype. During the TMON/WeMakePrice crisis I read the situation through data first and had the scenarios mapped out in advance; we wrapped it up in four weeks. The order I work in hasn't changed much since reporting. I ask what the real story is and who will read it, and only then reach for data and tools.
               </p>
               <p style={{ fontSize: '1.125rem', lineHeight: 1.8, color: 'var(--color-label-muted)' }}>
-                Now I lead a PR team at a large company. I run it with daily stand-ups, A/B tests, data-driven decisions, and a retrospective system. Lately what interests me is where technology, values, and communication meet.
+                Now I lead the PR team at GS Caltex. We meet briefly each morning, decide by looking at the numbers, and look back when things are done. In 2026 we changed a lot about how the team works. We started judging press releases by where and how they ran instead of how many articles they produced, and turned six months of news clippings, over 3,000 articles, into an archive we can ask questions of. The company's business story became a scrolling site in four languages, and internal jargon got short videos made without a camera. We built most of it ourselves, so fixing things was quick too.
               </p>
             </div>
             <div style={{ display: 'flex', flexDirection: 'column', gap: '32px' }}>
+              <div>
+                <p className="section-label">Selected Work, 2026</p>
+                <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>
+                  {[
+                    { slug: 'business-story-scrollytelling', title: 'Business Divisions Scrollytelling', sub: '4 languages · 40+ pages' },
+                    { slug: 'pr-intelligence-pipeline', title: 'PR Team Intelligence Pipeline', sub: 'Archive of 3,016 clippings' },
+                    { slug: 'meeting-room-glossary', title: 'Meeting Room Glossary', sub: 'Short-form jargon series' },
+                  ].map((item) => (
+                    <Link key={item.slug} href={`/en/portfolio/${item.slug}`} style={{ fontSize: '0.9375rem' }}>
+                      <span style={{ fontWeight: 600 }}>{item.title} →</span>
+                      <span style={{ color: 'var(--color-label-muted)', marginLeft: '8px' }}>{item.sub}</span>
+                    </Link>
+                  ))}
+                </div>
+              </div>
               <div>
                 <p className="section-label">Awards & Recognition</p>
                 <div style={{ display: 'flex', flexDirection: 'column', gap: '10px' }}>

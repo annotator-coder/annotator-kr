@@ -1,5 +1,5 @@
 ---
-order: 7
+order: 12
 title: Brand Marketing Dashboard
 category: Dashboard · Brand
 tags:

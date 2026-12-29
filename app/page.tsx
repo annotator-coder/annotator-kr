@@ -7,7 +7,7 @@ import { getKoAlternates } from '@/lib/hreflang'
 
 export const metadata: Metadata = {
   title: { absolute: 'Annotator(정원엽) — 기자 출신 PR 리드의 AI·커뮤니케이션 기록' },
-  description: '11년 기자 출신 PR 리드. AI 도구를 직접 만들며 커뮤니케이션과 엔지니어링의 경계에서 일합니다.',
+  description: '11년 기자 출신 PR 리드. 필요한 도구는 직접 코드를 짜서 만들어 씁니다.',
   alternates: getKoAlternates('/'),
 }
 

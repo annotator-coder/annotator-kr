@@ -7,11 +7,11 @@ import { getEnAlternates } from '@/lib/hreflang'
 
 export const metadata: Metadata = {
   title: { absolute: 'Annotator (Wonyeob Jung) — AI & Communications by a Journalist-turned PR Lead' },
-  description: 'PR Lead with 11 years as a journalist. Building AI tools at the intersection of communication and engineering.',
+  description: 'PR Lead with 11 years as a journalist. Builds the tools the job needs, in code.',
   alternates: getEnAlternates('/en'),
   openGraph: {
     title: 'Annotator (Wonyeob Jung) — AI & Communications by a Journalist-turned PR Lead',
-    description: 'PR Lead with 11 years as a journalist. Building AI tools at the intersection of communication and engineering.',
+    description: 'PR Lead with 11 years as a journalist. Builds the tools the job needs, in code.',
     url: 'https://annotator.kr/en',
     siteName: 'Annotator',
     type: 'website',
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
   twitter: {
     card: 'summary_large_image',
     title: 'Annotator (Wonyeob Jung) — AI & Communications by a Journalist-turned PR Lead',
-    description: 'PR Lead with 11 years as a journalist. Building AI tools at the intersection of communication and engineering.',
+    description: 'PR Lead with 11 years as a journalist. Builds the tools the job needs, in code.',
   },
 }
 

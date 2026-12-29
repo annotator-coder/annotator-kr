@@ -1,5 +1,5 @@
 ---
-order: 14
+order: 19
 title: SNS Content Proposal Automation System (Instagram · LinkedIn)
 category: Content Automation · AI
 tags:
@@ -9,28 +9,28 @@ tags:
   - Multi-channel
   - Brand Voice
 year: '2026'
-tagline: 'Channel-specific SNS content proposal automation'
+tagline: A system that turns out Instagram and LinkedIn content proposals every week, from research to mockups
 description: >-
-  A system that researches refining and future-energy issues to periodically propose Instagram and
-  LinkedIn carousel content ideas. The same pipeline skeleton is applied separately per channel, each
-  with its own tone, language, and visual grammar.
+  A system that researches refining and future-energy topics and regularly proposes card-news content for
+  Instagram and LinkedIn. The skeleton is shared; only the voice, language and illustration style change
+  by channel.
 problem: >-
-  Finding weekly SNS content material and drafting carousel concepts depended entirely on one person's
-  research bandwidth and time. The channels don't share a grammar — Instagram runs on casual Korean,
-  a warm cream palette, and strict 7-day news relevance, while LinkedIn runs on authoritative English
-  copy, a sky-blue isometric look, and looser timeliness — so every cycle started from scratch, which
-  made the work slow and inconsistent in quality.
+  Finding SNS topics and roughing out card-news mockups every week depended on how much one person could
+  dig up and how much time they had. The two channels could not be more different. Instagram is casual and
+  friendly in a cream palette, and lives on news from the past week. LinkedIn is in English, more serious,
+  uses sky-blue isometric art and is relaxed about timing. Planning each from scratch every time was slow,
+  and quality was uneven.
 approach:
-  - Designed a shared 7-stage pipeline — collect → reference → shortlist → draft → image → assemble → email draft — as a common skeleton for both channels, implemented as two separate skills (/insta-제안, /linkedin-제안)
-  - Differentiated the research rules per channel — Instagram strictly enforces a D-7-to-D 7-day window to stay newsy, while LinkedIn blends evergreen insight content with looser timeliness in a hybrid model
-  - Reverse-engineered color, typography, and card types from existing official content (2 Instagram carousel samples, 8 LinkedIn brand assets) into a fixed style template, then reproduced the card mockups in HTML/CSS so copy edits show up instantly
-  - Scoped image generation to photo/illustration areas only (flat hand-drawn style for Instagram, 3D isometric for LinkedIn) to keep brand tone consistent
-  - Placed two approval gates — right after topic shortlisting and right after the full draft — so nothing advances to the next stage without the team lead's sign-off
-  - Auto-generates and sends a summary email with links to the output, with verification happening together in a follow-up meeting
+  - Built a seven-step skeleton (collect, reference, select, full draft, images, assemble, email draft) shared by both channels, with separate /insta-제안 and /linkedin-제안 skills on top
+  - Gave each channel its own research rules. Instagram uses only news from the last seven days; LinkedIn mixes lasting ideas with recent issues
+  - Reverse-engineered colors, type and card layouts from existing official content (two Instagram carousels, eight LinkedIn brand assets) and locked them into templates. Cards are built in HTML/CSS, so copy edits show up immediately
+  - Used image generation only for photo and illustration slots, hand-drawn style for Instagram and 3D isometric for LinkedIn, so the tone holds
+  - Nothing moves forward without the team lead's sign-off twice, once after topics are picked and once after the full draft is set
+  - An email with a summary and links is generated automatically, and we review it together in the meeting
 outcome:
-  - Automatically produces, per channel, 3–5 weekly topic candidates plus a full carousel draft (6–8 cards for Instagram, 5–6 for LinkedIn) — from research through the email draft
-  - Reused the same pipeline skeleton to cut build time for the second channel (LinkedIn)
-  - Built fact-checking and brand-voice principles (no greenwashing, cite sources, disclose AI-drafted content) into the system itself, setting a quality floor for every output
+  - Each channel gets three to five topic candidates and full card-news mockups every week (six to eight cards for Instagram, five to six for LinkedIn), all the way to an email draft
+  - Reusing the Instagram skeleton made the LinkedIn version much faster to build
+  - Rules like no greenwashing, citing sources and disclosing AI drafts are built into the system, which sets a floor on quality
 featured: false
 relatedBlogSlugs: []
 ---

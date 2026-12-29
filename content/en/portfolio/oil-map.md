@@ -1,5 +1,5 @@
 ---
-order: 3
+order: 8
 title: Crude Oil Import Diversification Interactive Map
 category: Data Visualization
 tags:

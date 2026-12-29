@@ -1,5 +1,5 @@
 ---
-order: -1
+order: 3
 title: Meeting Room Glossary — An Internal Short-Form Series on Work Jargon
 category: Internal Communications · Video
 tags:

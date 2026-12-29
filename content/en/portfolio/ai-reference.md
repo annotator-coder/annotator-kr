@@ -1,5 +1,5 @@
 ---
-order: 9
+order: 14
 title: PR Team AI Reference
 category: AI · Team Operations
 tags:

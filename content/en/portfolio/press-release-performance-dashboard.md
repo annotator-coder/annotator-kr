@@ -1,5 +1,5 @@
 ---
-order: 13
+order: 18
 title: Press Release Performance Dashboard
 category: PR Performance · Data
 tags:
@@ -9,27 +9,27 @@ tags:
   - Node.js
   - Vercel
 year: '2026'
-tagline: 'Quality over quantity — weighting outlet, article type, and placement into a single press release score'
+tagline: A report card for press releases that counts where coverage landed, not just how much
 description: >-
-  A static dashboard that cumulatively tracks and debriefs the "coverage status" reports generated after
-  each press release goes out. Designed to measure quality, not just volume, through a 'PR Impact Score'
-  that weights individual outlet scores and print placement.
+  A static dashboard that tracks the coverage each press release earns and reviews it release by release.
+  A 'PR impact score' multiplies outlet scores by placement weights, so it measures where a story ran
+  instead of how many times.
 problem: >-
-  Coverage status reports for press releases were manually compiled and piled up as individual files. Each
-  release's performance was known only by gut feel, making time-series or campaign comparison, and KPI
-  management, impossible. A simple total-count tally showed only 'volume' — it missed 'quality' signals
-  like major-outlet placement, business relevance, prominence, and print coverage, along with tone and
-  how well key messages actually came through.
+  First-half coverage was tallied by hand and piled up as separate files. We knew which releases did well
+  only by feel, and there was no way to compare by period or campaign, or to manage it as a KPI. Total
+  counts showed volume and nothing else. Whether a story ran in a major outlet, whether the business got
+  a mention, how much space it got, what the tone was and whether our message survived into the article:
+  none of that showed up in the numbers.
 approach:
-  - Extracted outlet counts (previously compiled as PDFs) and AI-analyzed the body text of clipped articles (tone, byline, key-message penetration) in-session, loading everything into a single JSON source (releases.json)
-  - Built an individual outlet-score table (98 outlets seeded) and designed a 'PR Impact Score' formula that weights online, broadcast, and print scores
-  - Covered the pure calculation functions (calc.js) with node:test so new releases can be added without regressions
-  - Built and deployed a dashboard with KPI summary / time series / rankings / category ROI / tone & messaging / byline blocks, plus a single-release debrief card (card.html); results are compiled and compared the day after each release goes out
-  - Deliberately scoped out anything the data couldn't support (e.g., tone analysis across the full online volume) — surfacing only metrics that hold up, without inflating them
+  - Had AI read the PDF tallies and clippings we already received, pulling out tone, bylines and whether the key message made it in, and loaded everything into a single releases.json
+  - Scored 98 outlets and weighted online, broadcast and print placement to build the impact score formula
+  - Put node tests on the scoring function (calc.js) so adding a new release can't quietly shift old numbers
+  - Built and shipped blocks for KPI summary, time series, rankings, efficiency by category, tone and message, and bylines, plus a one-page debrief card per release (card.html). Results are pulled together the day after each release
+  - Left out anything the data couldn't support, such as tone analysis of every online article. The dashboard shows only numbers we can stand behind
 outcome:
-  - Converted individually distributed press releases into a single dataset comparable across time and category
-  - Shifted the dashboard's core metric from 'count' to an 'Impact Score' reflecting major-outlet and print placement quality
-  - New releases now flow into the pipeline automatically with just one added monitoring PDF and an AI session pass — no manual re-work
+  - Scattered release results became one dataset that can be compared by period and category
+  - The dashboard's yardstick moved from article counts to an impact score that reflects outlets and placement
+  - A new release goes into the dashboard with the monitoring PDF we always got plus one AI pass
 featured: false
 relatedBlogSlugs: []
 ---

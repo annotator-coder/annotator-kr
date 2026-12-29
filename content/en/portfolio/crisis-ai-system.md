@@ -1,5 +1,5 @@
 ---
-order: 2
+order: 7
 title: Media Crisis Response AI System
 category: AI · Crisis Management
 tags:
